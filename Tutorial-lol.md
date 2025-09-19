@@ -6,7 +6,7 @@
 
 To compile C60-Tweak: 
 
--download [undervolt 0.4](https://sourceforge.net/projects/undervolt/files/undervolt-0.4.tgz/download) as indicated in the rREADME
+-download [undervolt 0.4](https://sourceforge.net/projects/undervolt/files/undervolt-0.4.tgz/download) as indicated in the README
 -extract in the folder and open a terminal inside it
 -enter "make" in the terminal, copy the resulting binary to the indicated directories(/usr/local/sbin/ and /usr/local/bin/)
 
